@@ -2,5 +2,5 @@
 
 [[Automatic execution of node when a file is saved in VS Code]]
 
-[[TCR test && commit || revert]]
+[[TCR Test and Commit or Revert]]
 
