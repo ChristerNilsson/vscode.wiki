@@ -2,3 +2,4 @@
 * [Youtube: TCR in VS Code](https://www.youtube.com/watch?v=IIKndRX5qHw)
 
 * [Medium: Kent Beck](https://medium.com/@kentbeck_7670/test-commit-revert-870bbd756864)
+* [Marcus Hammarberg](http://www.marcusoft.net/2019/01/trying-out-test-commit-or-revert.html)
